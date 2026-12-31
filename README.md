@@ -170,8 +170,8 @@ gpresult /r /scope computer
 
 ## Supporting files
 
-- [`scripts/`](scripts/) — add the PowerShell provisioning script and a sanitized sample CSV here.
-- [`docs/`](docs/) — supporting network/configuration notes and project reflection.
+- [`scripts/`](scripts/) — PowerShell user provisioning script and sample employee CSV.
+- [`docs/`](docs/) — network configuration notes and project reflection.
 
 ## Project scope
 

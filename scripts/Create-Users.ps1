@@ -40,10 +40,6 @@ function New-TemporaryPassword {
     $Random = [System.Security.Cryptography.RandomNumberGenerator]::Create()
 
     try {
-        $PasswordCharacters = @(
-            $Upper[[System.Security.Cryptography.RandomNumberGenerator]::Create().GetHashCode() % $Upper.Length]
-        )
-
         # Select at least one character from each required category.
         $PasswordCharacters = @(
             $Upper[(Get-SecureIndex $Random $Upper.Length)]
